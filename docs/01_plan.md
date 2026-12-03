@@ -12,8 +12,8 @@ We use waterfall, because the app is small with limited and clear features. It d
 ## Members and Tasks
 | Name | NRP | Tasks|
 | ---- | --- | ---- |
-| Aisyah Putri Diza | 5025251062 | Requirements, Use case description, Design, Code (2 feature), Test and review, README, Presentation slide |
-| Amanda Putri C. | 5025251104 | Plan, Use case diagram, Code (3 feature), Test and review, README, Presentation slide |
+| Aisyah Putri Diza | 5025251062 | Requirements, Use case description, Design, Code (storage + 2 feature), Test and review, Presentation slide |
+| Amanda Putri C. | 5025251104 | Plan, Use case diagram, Code (main + 3 feature), Test and review, README, Presentation slide |
 
 ## Schedule
 | Day | Step | Output |
